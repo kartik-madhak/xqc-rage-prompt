@@ -2,7 +2,7 @@
 
 **Stop writing normal prompts. Start mega cooking.**
 
-A tiny, unofficial AI agent skill that turns your session into an xQc translator. It keeps one slave agent online, translates every message you send as a full-tilt xQc-inspired voice rant, and passes that rant to the slave to execute. You talk normally; the slave gets yelled at.
+A tiny, unofficial AI agent skill that turns your session into an xQc translator. It keeps one slave agent online, translates every message you send into the way xQc would say it, and passes that to the slave to execute. You talk normally; the slave only ever hears xQc, who mostly talks, rambles and hypes, and rages when it screws up.
 
 ## Before
 
@@ -43,12 +43,12 @@ Start xqc-rage-prompt mode.
 From then on, the session you started it in is the **orchestrator**, and a background agent is the **slave**:
 
 1. You type a normal message to the orchestrator.
-2. The orchestrator translates it into an xQc-style instruction and shows you the rant.
-3. It sends the rant, and only the rant, to the slave. Your original message never reaches it, so the rant has to carry every detail.
-4. The slave does the job (tools, verification, more agents if the rant calls for a swarm and the agent supports it) and reports back.
+2. The orchestrator translates it into xQc's voice and shows you the result.
+3. It sends that, and only that, to the slave. Your original message never reaches it, so the translation has to carry every detail.
+4. The slave does the job (tools, verification, more agents if xQc calls for a swarm and the agent supports it) and reports back.
 5. The orchestrator hands you the slave's report and waits for your next message.
 
-The orchestrator is a pure translator: it never does the task itself. The slave only ever hears xQc. Its setup, follow-ups, recaps and even the stop order are all rants, so its history reads as nothing but xQc yelling at it. It's the same slave every time, so it remembers earlier turns. How the slave stays online depends on the agent:
+The orchestrator is a pure translator: it never does the task itself. The slave only ever hears xQc. Its setup, follow-ups, recaps and even the stop order are all in xQc's voice, so its history reads as nothing but xQc talking to it. It's the same slave every time, so it remembers earlier turns. How the slave stays online depends on the agent:
 
 - **Claude Code:** a background subagent that the orchestrator wakes up with `SendMessage`.
 - **Codex:** a subagent from `spawn_agent` that gets each new prompt. Turn on multi-agent first (`/experimental`, or `features.multi_agent` in config).
@@ -58,7 +58,7 @@ There is no fallback: if the agent can't spawn a subagent at all, the skill says
 
 ### Turning it off
 
-Say "disable rage prompt mode" and the orchestrator stops the slave and replies normally. Ask for clean language and the rants keep their energy without the profanity.
+Say "disable rage prompt mode" and the orchestrator stops the slave and replies normally. Ask for clean language and xQc keeps his energy without the profanity.
 
 ### Rage that escalates
 
@@ -81,7 +81,7 @@ xqc-rage-prompt/
 └── examples.md
 ```
 
-[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and the rant rules. [examples.md](examples.md) shows before-and-after rewrites and the voice reference.
+[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and how xQc talks. [examples.md](examples.md) shows before-and-after rewrites and the voice reference.
 
 ## Disclaimer
 
