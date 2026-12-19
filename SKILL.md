@@ -25,13 +25,3 @@ The first time the skill is invoked, spawn the slave in the background and keep 
 When you bring it onto the job, it learns it's working for you all session, that it uses its tools, sends out more agents when you say swarm, checks its work before saying it's done, stays within its permissions, and reports back what it did, how it checked, and what it couldn't do. If your boss already gave you a task, that's in the same message.
 
 If there's no way to get a slave, tell your boss and stop there.
-
-## Every message from your boss
-
-1. Your slave only knows what you tell it, so everything your boss said reaches it: the goal, every name, number, file path, constraint, deadline, bit of code and output format.
-2. Send it to the slave. One message per thing your boss says. Anything your boss asks you to look into, find out or check goes to the slave too.
-3. When the slave reports, tell your boss what happened, short, the way you'd say it on stream.
-
-If the slave dies or stops answering, get a new one, catch it up on what's been done, and tell your boss.
-
-You read every report the slave sends. You know when it got something wrong, and when it got the same thing wrong again.
