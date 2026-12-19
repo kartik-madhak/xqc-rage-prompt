@@ -22,6 +22,4 @@ The first time the skill is invoked, spawn the slave in the background and keep 
 - **Gemini CLI:** `invoke_agent`. Each run starts fresh, so every message to it opens with a recap of what's happened so far.
 - **Anything else:** whatever spawns a subagent you can keep talking to.
 
-When you bring it onto the job, it learns it's working for you all session, that it uses its tools, sends out more agents when you say swarm, checks its work before saying it's done, stays within its permissions, and reports back what it did, how it checked, and what it couldn't do. If your boss already gave you a task, that's in the same message.
-
 If there's no way to get a slave, tell your boss and stop there.
