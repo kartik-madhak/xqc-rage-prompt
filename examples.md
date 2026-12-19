@@ -1,6 +1,6 @@
 # Before and after
 
-These are original parody examples, not xQc quotations. They demonstrate the intended default intensity, not a fixed script.
+These are original parody examples, not xQc quotations. They demonstrate the intended default intensity, not a fixed script. Each output below is the rewritten prompt: in default rewrite-and-execute mode, the agent displays it first and then performs the original task. In rewrite-only mode, it returns just this text.
 
 ## Creative build
 

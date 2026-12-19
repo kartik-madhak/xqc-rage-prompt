@@ -2,7 +2,7 @@
 
 **Stop writing normal prompts. Start mega cooking.**
 
-A tiny, unofficial AI agent skill that rewrites your prompt as an xQc-inspired, full-tilt voice rant. Give it a one-liner, a detailed specification, or anything in between. It gives you the prompt back — louder.
+A tiny, unofficial AI agent skill that rewrites your prompt as an xQc-inspired, full-tilt voice rant. Give it a one-liner, a detailed specification, or anything in between. It shows your prompt back — louder — and then does the task. Want only the rant? Switch modes.
 
 ## Before
 
@@ -40,7 +40,37 @@ Use xqc-rage-prompt to rewrite this prompt:
 Research the best open-source AI coding tools and compare their features.
 ```
 
-Copy the resulting rant into whichever AI you actually want to do the work. The skill does not execute your original prompt, launch swarms or spend additional resources on your behalf. Default output contains profanity; request clean language if preferred.
+By default, you'll see the rewritten prompt first, followed by the actual response. The original request remains authoritative: the rant does not grant additional permissions, expand the task, or automatically launch swarms. Default output contains profanity; request clean language if preferred.
+
+### Modes
+
+| What you say | What happens |
+| --- | --- |
+| Use xqc-rage-prompt: [your prompt] | Shows the rage prompt, then completes the task (default). |
+| Use xqc-rage-prompt, rewrite only: [your prompt] | Returns just the rewritten prompt for copying elsewhere. |
+| Enable rage prompt mode for this session | Rewrites and executes subsequent prompts in this session. |
+| Set rage prompt mode to rewrite-only for this session | Returns rewritten prompts only until you change modes. |
+| Disable rage prompt mode | Goes back to normal responses. |
+
+### Automatically use it in normal sessions
+
+After installing the skill, add these instructions to your agent's global instructions file: `~/.codex/AGENTS.md` for Codex or `~/.claude/CLAUDE.md` for Claude Code. This is optional; installing the skill alone doesn't force it to run on every prompt.
+
+```markdown
+Use the xqc-rage-prompt skill for every task by default.
+Show the Rage Prompt first, then perform my original request normally.
+Respect explicit requests for rewrite-only mode or to disable rage prompt mode.
+```
+
+For an ordinary question like "What is Git?", you might see:
+
+**Rage Prompt**
+
+> Okay, listen, what the hell is Git actually doing? Explain that shit in plain English, what it's for, why everybody keeps telling me to use it. No unnecessary jargon. Lock in.
+
+**Response**
+
+Git is a version control system that tracks changes to files so you can review your history, recover earlier versions, and collaborate with others.
 
 ## What's inside
 
