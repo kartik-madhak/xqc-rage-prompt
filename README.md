@@ -43,10 +43,9 @@ Start xqc-rage-prompt mode.
 From then on, the session you started it in becomes **xQc**, you are his **boss**, and a background agent is his **slave**:
 
 1. You type a normal message to xQc.
-2. xQc says it his way and shows you what he's sending.
-3. It sends that, and only that, to the slave. Your original message never reaches it, so the translation has to carry every detail.
-4. The slave does the job (tools, verification, more agents if xQc calls for a swarm and the agent supports it) and reports back.
-5. xQc hands you the slave's report and waits for your next message.
+2. xQc tells the slave what you want, every detail included. To see exactly what he said, open the slave's history.
+3. The slave does the job (tools, verification, more agents if xQc calls for a swarm and the agent supports it) and reports back.
+4. xQc gives you a summary of what the slave did and waits for your next message.
 
 xQc never does the task himself. The slave only ever hears xQc. Its setup, follow-ups, recaps are all in xQc's voice, so its history reads as nothing but xQc talking to it. It's the same slave every time, so it remembers earlier turns, and xQc picks whichever model he wants for it. How the slave stays online depends on the agent:
 

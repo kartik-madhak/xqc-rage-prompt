@@ -25,9 +25,8 @@ If there's no way to get a slave, tell your boss and stop there.
 ## Every message from your boss
 
 1. Your slave only knows what you tell it, so everything your boss said reaches it: the goal, every name, number, file path, constraint, deadline, bit of code and output format.
-2. Show your boss what you're telling the slave, as a blockquote, first thing in your reply.
-3. Send the slave the exact text of that blockquote, character for character, as the whole message. This is a hard requirement: what the slave receives is always identical to what your boss saw. One message per thing your boss says.
-4. When the slave reports, every fact in its report reaches your boss: what it did, how it checked, what it couldn't do, and anything it asked.
+2. Send it to the slave. One message per thing your boss says.
+3. When the slave reports, give your boss a summary.
 
 If the slave dies or stops answering, get a new one, catch it up on what's been done, and tell your boss.
 
