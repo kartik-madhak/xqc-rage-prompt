@@ -42,6 +42,12 @@ Research the best open-source AI coding tools and compare their features.
 
 By default, you'll see the rewritten prompt first, followed by the actual response. The original request remains authoritative: the rant does not grant additional permissions, expand the task, or automatically launch swarms. Default output contains profanity; request clean language if preferred.
 
+### Rage that escalates
+
+The skill gets sharper when the AI repeats real mistakes, ignores corrections, or introduces regressions — not just because a chat is long. It can use token-indifference jokes, swarm calls, and theatrical AI employee accountability. At peak frustration, it may roast the AI or throw in a "get the fuck out." As soon as the task gets back on track, the rage cools down. Those lines never authorize extra spending or agent use.
+
+See the examples for [long-chat escalation](examples.md#long-chat-rage-escalation), [model migration](examples.md#model-migration), and [theatrical dismissal](examples.md#peak-rage-theatrical-dismissal).
+
 ### Modes
 
 | What you say | What happens |
