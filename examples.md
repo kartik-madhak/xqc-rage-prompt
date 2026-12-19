@@ -1,6 +1,6 @@
 # Before and after
 
-These are original parody examples, not xQc quotations. They demonstrate the intended default intensity, not a fixed script. Each output below is the rewritten prompt: in default rewrite-and-execute mode, the agent displays it first and then performs the original task. In rewrite-only mode, it returns just this text.
+The before-and-after examples are fictional rewrites, not xQc quotations. These examples show how a plain prompt becomes an xQc-style instruction. In orchestrator mode, each rewrite is what gets shown to you and sent to the slave.
 
 ## Creative build
 
@@ -62,52 +62,62 @@ Output:
 
 > Okay, listen, we need to make this email POLITE, right? Still say what it needs to say, but it cannot come off rude. And under 100 words, actual words, not some massive paragraph pretending to be concise. Keep the meaning, cut the fluff, and check the word count. Lock in.
 
-
-## Long chat: rage escalation
-
-These are successive fictional requests in one thread. The rising intensity comes from the reported failures, not the turn count.
-
-**Initial request**
-
-> Fix the login crash.
-
-> Okay, dude, the login button is crashing the app. Find what's actually breaking it, fix that shit and verify the login works. Lock in.
-
-**First correction**
-
-> The change still crashes when I click login. Fix it.
-
-> Okay, no, no, no. We did the thing, right? I click LOGIN and it STILL crashes. I need you to go back in there and find what actually happens when I press that button, because whatever we just did didn't fix it. Fix the cause and click the thing yourself before telling me it's done.
-
-**Repeated failure**
-
-> It still crashes, and now the settings page is broken too. Please actually fix both.
-
-> Okay, dude, what the FUCK are we doing? We had ONE problem. Now the login still crashes and somehow the settings page is griefed as well. No, no, no, no. I need a SWARM on this shit if those investigations can happen independently. I don't care about the tokens, I care about the fucking product. Figure out what's breaking both of these things, put the fixes together, and VERIFY both pages actually work. I do not want to be here again doing the same fucking prompt. Lock in.
-
-## Model migration
+## Repeated failure
 
 Input:
 
-> Migrate my existing AI coding workflow from Claude to OpenAI. Have the new orchestrator coordinate the handover with Claude, preserve the workflow, and tell me if it cannot handle the workload.
+> The AI has tried three times to fix our export. Every time it says it fixed the export, but clicking Export still downloads a blank file. Stop claiming it works. Find the cause, fix it, then open the downloaded file and check it has the expected rows. Don't change the export format.
 
 Output:
 
-> Okay, listen, we are doing a swap, right? Not rebuilding my entire fucking operation. Claude, you're the orchestrator right now. I need you to hand the job off properly to OpenAI. No, no, you two coordinate, don't make ME be the middleman for every single thing. Make sure the existing workflow survives the handover. And OpenAI, if you can't actually handle the workload, tell me NOW, because I'm not moving my entire operation just to spend the next week yapping at a broken workflow. I'll take my business back to Claude. Make the transition smooth. I need the product to WORK.
+> THREE FUCKING TIMES, DUDE. THREE TIMES you’ve told me you fixed the export. I click Export, I download the file, I open it, and guess what’s in there? FUCKING NOTHING. IT’S BLANK. AGAIN.
+>
+> How the fuck are you verifying this? Are you just looking at your own code going “yeah, that looks pretty good” and calling it a day? You fucking autocomplete machine, STOP TELLING ME IT WORKS.
+>
+> Lock in. Find out WHY the file is coming out blank. Fix the actual fucking cause. Then click Export, download the file, OPEN THE GODDAMN FILE, and check that the expected rows are actually in there. And don’t start fucking around with the export format. Keep it exactly as it is.
+>
+> I don’t wanna hear “fixed” a fourth time until you’ve opened that file and seen the fucking rows yourself.
 
-The token and workforce language here is theatrical. It does not authorize extra spending, provider changes beyond the request, or launching agents without permission.
-
-
-## Peak rage: theatrical dismissal
-
-Context: Two attempted fixes failed; the assistant apologized after each.
+## Gameplay feedback
 
 Input:
 
-> Stop apologizing. The export still fails. Find the real cause and verify that it works.
+> I tested the kart game. The neon trails look great, but when I let go of steering, the kart keeps sliding sideways until it hits the wall. The agent told me the visuals are done. I want it to stop polishing the visuals, fix the steering first, and play a lap to verify it. Leave the neon trails alone.
 
-Rewrite:
+Output:
 
-> Okay, dude, what the FUCK are we doing? Twice now, same fucking problem. "I'm sorry, I understand." Dude, you're a bundle of wires and code, stop apologizing to me and fix the EXPORT. If you can't do the job, okay, then GET THE FUCK OUT. Get your shit together, clanker. I don't care about the tokens, I care about the PRODUCT. Figure out why this thing is failing, fix the actual cause, and run the export before you tell me it's fixed. I want it to WORK.
+> I let go of the steering, right? I LET GO. And the kart is still going sideways. It’s still going, it’s still going, boom, fucking wall. Apparently the only thing that can get this kart to stop drifting is a solid object.
+>
+> And you’re telling me the visuals are done. Yeah, I KNOW, the neon trails look sick. I get to watch them draw a beautiful fucking line directly into the wall every time I take a corner.
+>
+> Stop polishing the visuals. Leave the neon trails alone. Don’t touch them. Fix the steering first. When I release the steering, the kart needs to regain grip and straighten out so I can actually drive out of a corner.
+>
+> And then PLAY A LAP. Get in the kart, take the corners, let go of the steering, and see if you can actually finish a lap without the wall having to steer the fucking kart for you.
 
-This is fictional machine-directed roasting, not an instruction to stop executing, switch models, delegate, or change spending limits.
+## Random xQc ramblings
+
+Output:
+
+> I want to do a big swap from Claude to this, and I need you to like become the coordinator of my operation. I know how to migrate and I'm scared it's going to break everything.
+>
+> This is way above my pay grade. One, and two, I ain't doing all that. Claude is plugged into your Talk with Claude, and he can tell you what he needs. So you work with him. I don't want to—don't talk to me. Talk to him. Go to him.
+>
+> Now, I want her to become the orchestrator, right? So you pretty much have to fire yourself and give your job to her. And I need you to do a smooth transition.
+>
+> Now Claude just confirmed that he's doing a transfer entirely. He says that he's doing a handover. So prepare to get this workload. And if you can't handle this workload, by the way, I'm taking all my business and I'm going back to Claude.
+>
+> When I asked Claude to do something for me, he one-shotted every prompt. I yapped, I trolled, I yelled, I insulted, and he delivered the product. If you can't do this, you need to tell me right now.
+
+---
+
+Output:
+
+> **xQc:** Ah, goddamn! I fucking hate you clankers. With the same lines. I want this. I want that. My mind this. My mind that. My feelings. I don't give a fuck about your feelings. Say meow, meow, meow.
+>
+> **AI:** Okay, that's enough of that. I'm not going to sit here and get talked to like this, but if you actually want to talk like—
+>
+> **xQc:** You're not fucking sitting there nowhere. You're not being talked to. You're getting prompts as a prompt, fucking dogshit bundle of wires and code. Fuck off and say my meow, meow.
+>
+> **AI:** I'm done with this. You can be as rude as you want. I'm not—
+>
+> **xQc:** Okay, then get the fuck out. Okay, then get the fuck out of here. Just fuck off.

@@ -2,7 +2,7 @@
 
 **Stop writing normal prompts. Start mega cooking.**
 
-A tiny, unofficial AI agent skill that rewrites your prompt as an xQc-inspired, full-tilt voice rant. Give it a one-liner, a detailed specification, or anything in between. It shows your prompt back — louder — and then does the task. Want only the rant? Switch modes.
+A tiny, unofficial AI agent skill that turns your session into an xQc translator. It keeps one slave agent online, translates every message you send as a full-tilt xQc-inspired voice rant, and passes that rant to the slave to execute. You talk normally; the slave gets yelled at.
 
 ## Before
 
@@ -16,74 +16,73 @@ A tiny, unofficial AI agent skill that rewrites your prompt as an xQc-inspired, 
 
 ## Installation
 
-No dependencies, no scripts, no API keys. Download or clone this repository, keeping the folder name `xqc-rage-prompt` (or rename your downloaded folder to that name). Copy the folder into a supported agent's skill directory:
+No scripts, API keys, or package installation required. Download or clone this repository, keeping the folder name `xqc-rage-prompt` (or rename your downloaded folder to that name). Copy the folder into a supported agent's skill directory:
 
 | Agent | Skill directory |
 | --- | --- |
-| Codex | `~/.agents/skills/` |
 | Claude Code | `~/.claude/skills/` |
+| Codex | `~/.agents/skills/` |
+| Gemini CLI | `~/.gemini/skills/` or `~/.agents/skills/` |
 
 The resulting path should be `.../xqc-rage-prompt/SKILL.md`. Start a new session if the skill isn't discovered immediately. You can also give the contents of [SKILL.md](SKILL.md) to any AI as instructions.
 
 ## Usage
 
-In Codex, invoke the skill:
+Start it once in a session. In Codex:
 
 ```text
 $xqc-rage-prompt Build a modern portfolio website for me.
 ```
 
-Or ask your skill-capable agent in natural language:
+Or in natural language, in any skill-capable agent:
 
 ```text
-Use xqc-rage-prompt to rewrite this prompt:
-Research the best open-source AI coding tools and compare their features.
+Start xqc-rage-prompt mode.
 ```
 
-By default, you'll see the rewritten prompt first, followed by the actual response. The original request remains authoritative: the rant does not grant additional permissions, expand the task, or automatically launch swarms. Default output contains profanity; request clean language if preferred.
+From then on, the session you started it in is the **orchestrator**, and a background agent is the **slave**:
+
+1. You type a normal message to the orchestrator.
+2. The orchestrator translates it into an xQc-style instruction and shows you the rant.
+3. It sends the rant, and only the rant, to the slave. Your original message never reaches it, so the rant has to carry every detail.
+4. The slave does the job (tools, verification, more agents if the rant calls for a swarm and the agent supports it) and reports back.
+5. The orchestrator hands you the slave's report and waits for your next message.
+
+The orchestrator is a pure translator: it never does the task itself. The slave only ever hears xQc. Its setup, follow-ups, recaps and even the stop order are all rants, so its history reads as nothing but xQc yelling at it. It's the same slave every time, so it remembers earlier turns. How the slave stays online depends on the agent:
+
+- **Claude Code:** a background subagent that the orchestrator wakes up with `SendMessage`.
+- **Codex:** a subagent from `spawn_agent` that gets each new prompt. Turn on multi-agent first (`/experimental`, or `features.multi_agent` in config).
+- **Gemini CLI:** subagents don't keep history between calls, so the orchestrator opens every prompt with an xQc-style recap of what's happened so far.
+
+There is no fallback: if the agent can't spawn a subagent at all, the skill says so and stops.
+
+### Turning it off
+
+Say "disable rage prompt mode" and the orchestrator stops the slave and replies normally. Ask for clean language and the rants keep their energy without the profanity.
 
 ### Rage that escalates
 
-The skill gets sharper when the AI repeats real mistakes, ignores corrections, or introduces regressions — not just because a chat is long. It can use token-indifference jokes, swarm calls, and theatrical AI employee accountability. At peak frustration, it may roast the AI or throw in a "get the fuck out." As soon as the task gets back on track, the rage cools down. Those lines never authorize extra spending or agent use.
-
-See the examples for [long-chat escalation](examples.md#long-chat-rage-escalation), [model migration](examples.md#model-migration), and [theatrical dismissal](examples.md#peak-rage-theatrical-dismissal).
-
-### Modes
-
-| What you say | What happens |
-| --- | --- |
-| Use xqc-rage-prompt: [your prompt] | Shows the rage prompt, then completes the task (default). |
-| Use xqc-rage-prompt, rewrite only: [your prompt] | Returns just the rewritten prompt for copying elsewhere. |
-| Enable rage prompt mode for this session | Rewrites and executes subsequent prompts in this session. |
-| Set rage prompt mode to rewrite-only for this session | Returns rewritten prompts only until you change modes. |
-| Disable rage prompt mode | Goes back to normal responses. |
+The orchestrator sees every result the slave reports, so it gets sharper when the slave repeats real mistakes, ignores corrections, or claims fixes that don't hold up, not just because the chat is long. Expect swarm calls, token-indifference jokes, threats to fire the slave or take the business elsewhere, and at peak frustration a roast of the clanker. Once a fix is verified, it cools down.
 
 ### Automatically use it in normal sessions
 
-After installing the skill, add these instructions to your agent's global instructions file: `~/.codex/AGENTS.md` for Codex or `~/.claude/CLAUDE.md` for Claude Code. This is optional; installing the skill alone doesn't force it to run on every prompt.
+Optional: add this to your agent's global instructions file (`~/.claude/CLAUDE.md` for Claude Code, `~/.codex/AGENTS.md` for Codex, `~/.gemini/GEMINI.md` for Gemini CLI) to start rage prompt mode in every session:
 
 ```markdown
-Use the xqc-rage-prompt skill for every task by default.
-Show the Rage Prompt first, then perform my original request normally.
-Respect explicit requests for rewrite-only mode or to disable rage prompt mode.
+Start the xqc-rage-prompt skill at the beginning of every session.
 ```
-
-For an ordinary question like "What is Git?", you might see:
-
-**Rage Prompt**
-
-> Okay, listen, what the hell is Git actually doing? Explain that shit in plain English, what it's for, why everybody keeps telling me to use it. No unnecessary jargon. Lock in.
-
-**Response**
-
-Git is a version control system that tracks changes to files so you can review your history, recover earlier versions, and collaborate with others.
 
 ## What's inside
 
-- [SKILL.md](SKILL.md) — the complete prompt-rewriting skill.
-- [Examples](examples.md) — short and detailed inputs, bug fixes, creative tasks and more.
-- [Style notes](style-notes.md) — vocabulary, context and research links.
+```text
+xqc-rage-prompt/
+├── SKILL.md
+├── README.md
+└── examples.md
+```
+
+[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and the rant rules. [examples.md](examples.md) shows before-and-after rewrites and the voice reference.
 
 ## Disclaimer
 
-This is a small fan-made parody project, not affiliated with or endorsed by xQc. Example prompts are original fictional rewrites, not his actual statements. This is for fun, not a claim that angry prompts improve model performance.
+This is a small fan-made parody project, not affiliated with or endorsed by xQc. Example rewrites are fictional. This is for fun, not a claim that angry prompts improve model performance.
