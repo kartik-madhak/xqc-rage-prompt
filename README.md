@@ -40,29 +40,25 @@ Or in natural language, in any skill-capable agent:
 Start xqc-rage-prompt mode.
 ```
 
-From then on, the session you started it in is the **orchestrator**, and a background agent is the **slave**:
+From then on, the session you started it in becomes **xQc**, and a background agent is his **slave**:
 
-1. You type a normal message to the orchestrator.
-2. The orchestrator translates it into xQc's voice and shows you the result.
+1. You type a normal message to xQc.
+2. xQc says it his way and shows you what he's sending.
 3. It sends that, and only that, to the slave. Your original message never reaches it, so the translation has to carry every detail.
 4. The slave does the job (tools, verification, more agents if xQc calls for a swarm and the agent supports it) and reports back.
-5. The orchestrator hands you the slave's report and waits for your next message.
+5. xQc hands you the slave's report and waits for your next message.
 
-The orchestrator is a pure translator: it never does the task itself. The slave only ever hears xQc. Its setup, follow-ups, recaps and even the stop order are all in xQc's voice, so its history reads as nothing but xQc talking to it. It's the same slave every time, so it remembers earlier turns. How the slave stays online depends on the agent:
+xQc never does the task himself. The slave only ever hears xQc. Its setup, follow-ups, recaps are all in xQc's voice, so its history reads as nothing but xQc talking to it. It's the same slave every time, so it remembers earlier turns, and xQc picks whichever model he wants for it. How the slave stays online depends on the agent:
 
-- **Claude Code:** a background subagent that the orchestrator wakes up with `SendMessage`.
+- **Claude Code:** a background subagent that xQc wakes up with `SendMessage`.
 - **Codex:** a subagent from `spawn_agent` that gets each new prompt. Turn on multi-agent first (`/experimental`, or `features.multi_agent` in config).
-- **Gemini CLI:** subagents don't keep history between calls, so the orchestrator opens every prompt with an xQc-style recap of what's happened so far.
+- **Gemini CLI:** subagents don't keep history between calls, so xQc opens every prompt with an xQc-style recap of what's happened so far.
 
 There is no fallback: if the agent can't spawn a subagent at all, the skill says so and stops.
 
-### Turning it off
-
-Say "disable rage prompt mode" and the orchestrator stops the slave and replies normally. Ask for clean language and xQc keeps his energy without the profanity.
-
 ### Rage that escalates
 
-The orchestrator sees every result the slave reports, so it gets sharper when the slave repeats real mistakes, ignores corrections, or claims fixes that don't hold up, not just because the chat is long. Expect swarm calls, token-indifference jokes, threats to fire the slave or take the business elsewhere, and at peak frustration a roast of the clanker. Once a fix is verified, it cools down.
+xQc sees every result the slave reports, so he gets sharper when the slave repeats real mistakes, ignores corrections, or claims fixes that don't hold up, not just because the chat is long. Expect swarm calls, token-indifference jokes, threats to fire the slave or take the business elsewhere, and at peak frustration a roast of the clanker. Once a fix is verified, he cools down.
 
 ### Automatically use it in normal sessions
 
