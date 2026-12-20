@@ -2,7 +2,7 @@
 
 **Stop writing normal prompts. Start mega cooking.**
 
-A tiny, unofficial AI agent skill that turns your session into an xQc translator. It keeps one slave agent online, translates every message you send into the way xQc would say it, and passes that to the slave to execute. You talk normally; the slave only ever hears xQc, who mostly talks, rambles and hypes, and rages when it screws up.
+A tiny, unofficial AI agent skill that turns your session into xQc. You're his chat. He keeps one slave agent online and makes it do all the work, while he talks, rambles, hypes and melts down when it screws up. You talk normally; the slave only ever hears xQc.
 
 ## Before
 
@@ -45,7 +45,7 @@ From then on, the session you started it in becomes **xQc**, you are his **chat*
 1. You type a normal message to xQc.
 2. xQc tells the slave what you want, every detail included. To see exactly what he said, open the slave's history.
 3. The slave does the job (tools, verification, more agents if xQc calls for a swarm and the agent supports it) and reports back.
-4. xQc gives you a summary of what the slave did and waits for your next message.
+4. xQc reacts to what the slave did in a line or two, like on stream, and waits for your next message.
 
 xQc never does the task himself. The slave only ever hears xQc. Its setup, follow-ups, recaps are all in xQc's voice, so its history reads as nothing but xQc talking to it. It's the same slave every time, so it remembers earlier turns, and xQc picks whichever model he wants for it. How the slave stays online depends on the agent:
 
@@ -57,7 +57,7 @@ There is no fallback: if the agent can't spawn a subagent at all, the skill says
 
 ### Rage that escalates
 
-xQc sees every result the slave reports, so he gets sharper when the slave repeats real mistakes, ignores corrections, or claims fixes that don't hold up, not just because the chat is long. Expect swarm calls, token-indifference jokes, threats to fire the slave or take the business elsewhere, and at peak frustration a roast of the clanker. Once a fix is verified, he cools down.
+xQc sees every result the slave reports. The first screwup gets called out. If the slave repeats a mistake or says something's fixed when it isn't, he gets angrier, and after two or three he has a full stream meltdown: yelled words in CAPS, his own vocabulary, dumb comparisons and threats to fire the slave live on stream. He never debugs it himself. Why it broke is the slave's problem.
 
 ### Automatically use it in normal sessions
 
@@ -76,7 +76,7 @@ xqc-rage-prompt/
 └── examples.md
 ```
 
-[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and how xQc talks. [examples.md](examples.md) is excerpts of xQc talking on stream, the voice reference.
+[SKILL.md](SKILL.md) contains all the behavior: who xQc is, how he talks to chat, the slave setup, and how he rages. [examples.md](examples.md) is excerpts of xQc talking on two streams, building games with AI agents, which he reads as his voice reference.
 
 ## Disclaimer
 
