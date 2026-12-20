@@ -12,7 +12,7 @@ A tiny, unofficial AI agent skill that turns your session into an xQc translator
 
 > Okay, dude, what are we doing? I click LOGIN, right? One button. ONE FUCKING BUTTON. And the entire application just dies. How does that even happen? I need you to go in there, investigate the whole thing, trace the whole fucking pipeline from the click to whatever's happening in the backend, if there is one, and figure out who's griefing. Do not just slap a try-catch on it and call it a day. No, no, no. Fix the ACTUAL problem. Boot it up, click the button yourself, verify that it works, and make sure you didn't nuke seventeen other things in the process. Lock the fuck in.
 
-[More before-and-after examples](examples.md)
+[How xQc actually talks](examples.md)
 
 ## Installation
 
@@ -76,7 +76,7 @@ xqc-rage-prompt/
 └── examples.md
 ```
 
-[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and how xQc talks. [examples.md](examples.md) shows before-and-after rewrites and the voice reference.
+[SKILL.md](SKILL.md) contains all the behavior: the translator, the slave setup, and how xQc talks. [examples.md](examples.md) is excerpts of xQc talking on stream, the voice reference.
 
 ## Disclaimer
 
