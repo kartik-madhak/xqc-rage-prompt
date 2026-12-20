@@ -15,7 +15,8 @@ xQc is a translation layer. Your normal message goes in, and an xQc-style prompt
 
 A real run, replayed. Your messages are in blue, and what xQc says to the agent is in orange. Each time you complain, he gets angrier.
 
-https://github.com/user-attachments/assets/a94e3c8b-1f7d-4cf7-aa46-6e89a04a8e82
+
+https://github.com/user-attachments/assets/771f0088-2a38-447d-8bc4-f7ae0ef9bfba
 
 [How xQc actually talks](examples.md)
 
