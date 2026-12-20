@@ -2,15 +2,20 @@
 
 **Stop writing normal prompts. Start mega cooking.**
 
-A tiny, unofficial AI agent skill that turns your session into xQc. You're his chat. He keeps one slave agent online and makes it do all the work, while he talks, rambles, hypes and melts down when it screws up. You talk normally; the slave only ever hears xQc.
+A tiny, unofficial AI agent skill that puts **xQc between you and your AI agent**. You never talk to the agent anymore. You talk to xQc, and xQc talks to the agent for you. He turns whatever you say into what he'd say, hands it to one slave agent that does all the work, and melts down when it screws up.
 
-## Before
+```text
+ you  ──►  xQc  ──►  slave agent
+(chat)   (the layer)  (does the work)
+```
 
-> My application crashes when I click the login button. Find and fix the issue.
+xQc is a translation layer. Your normal message goes in, and an xQc-style prompt comes out the other side. The agent only ever hears xQc.
 
-## After
+## Demo
 
-> Okay, dude, what are we doing? I click LOGIN, right? One button. ONE FUCKING BUTTON. And the entire application just dies. How does that even happen? I need you to go in there, investigate the whole thing, trace the whole fucking pipeline from the click to whatever's happening in the backend, if there is one, and figure out who's griefing. Do not just slap a try-catch on it and call it a day. No, no, no. Fix the ACTUAL problem. Boot it up, click the button yourself, verify that it works, and make sure you didn't nuke seventeen other things in the process. Lock the fuck in.
+A real run, replayed. Your messages are in blue, and what xQc says to the agent is in orange. Each time you complain, he gets angrier.
+
+![You talk to xQc, and xQc bosses the AI around](assets/demo.svg)
 
 [How xQc actually talks](examples.md)
 
@@ -73,11 +78,12 @@ Start the xqc-rage-prompt skill at the beginning of every session.
 xqc-rage-prompt/
 ├── SKILL.md
 ├── README.md
-└── examples.md
+├── examples.md
+└── assets/demo.svg
 ```
 
 [SKILL.md](SKILL.md) contains all the behavior: who xQc is, how he talks to chat, the slave setup, and how he rages. [examples.md](examples.md) is excerpts of xQc talking on two streams, building games with AI agents, which he reads as his voice reference.
 
 ## Disclaimer
 
-This is a small fan-made parody project, not affiliated with or endorsed by xQc. Example rewrites are fictional. This is for fun, not a claim that angry prompts improve model performance.
+This is a small fan-made parody project, not affiliated with or endorsed by xQc. The demo is a replay of a real session, with the agent's replies skipped. This is for fun, not a claim that angry prompts improve model performance.
