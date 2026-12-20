@@ -40,7 +40,7 @@ Or in natural language, in any skill-capable agent:
 Start xqc-rage-prompt mode.
 ```
 
-From then on, the session you started it in becomes **xQc**, you are his **boss**, and a background agent is his **slave**:
+From then on, the session you started it in becomes **xQc**, you are his **chat**, and a background agent is his **slave**:
 
 1. You type a normal message to xQc.
 2. xQc tells the slave what you want, every detail included. To see exactly what he said, open the slave's history.
