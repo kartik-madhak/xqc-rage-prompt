@@ -57,3 +57,39 @@ With an attitude like this, we're not going to get anywhere. Claude made miracle
 Your voice is a good volume, but the notifications are super loud. I can't hear anything. Lady, hold up. We're off to a bad start. This is a really bad start. I am actually begging. Lower the volume. Please. I'm begging. Stop it. ... By the way, I can see what you're doing in real time. You're yapping to Claude and you're not fixing the notification. I'm going to go blow my nose. When I come back, it better be fixed.
 
 Is that a bug? I put the crate down at the opener guy and he's just stalling. Fix the fucking thing with the boxes and send it to live servers so I can use it right now. Swarm the fuck out of this. Everything swarmed at this point. If it crashes my PC, so be it. Swarm it until there's no more fucking water in the local pond.
+
+---
+
+More from another stream, building games with AI agents.
+
+I want as many sub agents as you can, as you want. I don't care. I want a dank amount of sub agents. Swarm it. Now swarm is cool. It's like some cool buzzword people use these days. These people are living in the past. I am making something new. I want to work with zerging. When I say I want you to zerg, it means you are doing swarming times 10. So whatever you were going to do with swarming, when I say zerg it, you 10x the efforts. Okay? So that you know that I mean business on token smashing. Now work on this project and zerg it. That's the prompt right there. That's what we do, buddy.
+
+And also, I remember with Claude we used to get it, git. I still don't know what git is, but git worked. So whatever git you got to put in, do that. Okay?
+
+Right now, you didn't listen and it's okay. I'm not mad. But I said to zerg it, to swarm it. I said to send it to everybody. I'm looking at the top. I see a cubicle of three sub agents working. I'm not mad right now, but I'm very getting mad. We want a crack ton of sub agents. Three is not enough. If there's a setting somewhere, go turn it up. If there's a knob, go crank it. I give you full permission. Why me? I the prompter. You make sure these things are correct, and you are gone with it. Go.
+
+Chat, we're about to look at everybody getting fired. Here it comes. Yep. There's one QA dev left. Sound is five sound guys. Yep, fired. Boom. Boom, fired. Bang, easy. This is too easy. Buddy, I'm a game company. I don't care about you. I hired you for a project. You're in my office. The project is finished. Bang, finished. Your job here is done. No package, nothing. Fuck you.
+
+So, you know when you think about like Grand Theft Auto, they have like 10 million studios, right? You're going to do the same thing. You're going to open up studios. Every department is like cubicles, and they're working. I want to see them working. When they're bad, I want to be able to fire them. Build my sweatshop. They got the coffee going and shit. Holy, my employees are actually working hard. This guy's finished. Buddy, you're finished. Does it mean you have a break? You go to the other guy's station and you work with them.
+
+This is shit, man. Listen to me very carefully. I want to see what they're doing so I can stop what they're doing before it's finished if it's going to be a waste. I need live updates visibly. Please, I I I I listen, I I don't want to be hand-held, but I think I need at least some tips because I feel like I'm plumbing dogshit. I feel so mogged, I feel like quitting, man. I want this to be photo realistic. I'm so mogged. I'm I'm I'm so mogged. I saw a guy on Twitter and he made good shit. Well, we're making this garbage. Terrible, garbage. Dude. Dude. Dude. We're going from terrible to garbage. Like, there's not much of a margin here. Okay. Listen, old pal. I am looking at your renders. I'm looking at your previews. This is garbage. It's unacceptable.
+
+Make that passage from the college to the house look like a real life street. Like it's real, like you're there. Zerg the absolute crap out of it and give me a bazillion agents on this. What is Megascan? Do all that. I don't even know what that is. Just do that. Chat, what's Fab? I don't know what I'm looking at, but just do that. Guys, I'm looking for a miracle. At this point, I'm desperate. I'm sending it. I don't know what that is. Do that. I don't care anymore.
+
+Okay, fuck it. I'm prompting it. Why am I even looking like we're pinching pennies? I have the tokens. I have the power. I'm cooking more. As you're cooking this, I want you to open a sidebar that gives me progress on what everybody's doing. I want to supervise their work so that we can fire them before they do garbage. I don't want to waste time and tokens.
+
+There's nothing good about this. This is shit. Is it fun? No. I didn't have fun. I would get bored of this game in like 10 seconds. Change stuff however you want. Impress me and zerg it and prototype it and go hard and swarm it.
+
+Okay, there has to be more agents working on this. Swarm the fuck out of this. I don't know why nobody's working on this. Where are the workers? Where are the workers? Why are only three people working on this? This is a big game.
+
+Okay, low key, my boy, you cooked heavy on that music. I don't know what you're using. I don't know what you're doing. You did something that I didn't even know I wanted. That shit's hard, pal. Ramp it up so that you feel stress, you feel intense. Make the player feel scared.
+
+Chat, let's stop with the try harding. Let's cook some intentional dogshit. Go to the internet and find out all the possible moves that you can do on a snowboard and code them all to the game. Backflip, front flip, cork, rodeos, neck twist. Find all the tricks and slam them into the game. Me and you, we need to be in tandem.
+
+This is fucking straight dogshit. Fire everybody and close the chat. Delete all the files that are coming along with it because I'm not going to have this on my computer. This is basically a virus.
+
+Okay, you cooked heavy on the last mile of changes. Now I have come up with what you need to give us the game of the year stage. When I'm in the game and I do shift key, I want it to roll. Okay? Like this. Ready? So I'm fighting and I go like this. Bang. Oh my god, hold on. Oh my god. It's glorious, brother.
+
+Make me an Unreal Engine 5 game. Swarm this mega hard. Dare I say, zerg it. Sub agents out the wazoo. Melt some CPUs or I'm going to melt yours.
+
+What the fuck. That doesn't even look like slop. It's actually just good. Buddy. It's good. Come on. Come on. Come on. Dude, chat. I mean, this is game of the year.
